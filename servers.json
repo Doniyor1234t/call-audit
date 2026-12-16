@@ -1,0 +1,17 @@
+{
+  "timezone_offset_hours": 5,
+  "servers": [
+    {
+      "name": "server1",
+      "url": "http://192.168.1.254/records/{Y}/{m}/{d}/"
+    },
+    {
+      "name": "server2",
+      "url": "http://192.168.1.250/recordings/{Y}/{m}/{d}/",
+      "user": "dialer",
+      "password": "passw0rd",
+      "user_env": "SERVER2_USER",
+      "pass_env": "SERVER2_PASS"
+    }
+  ]
+}

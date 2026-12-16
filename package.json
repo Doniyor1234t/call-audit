@@ -1,0 +1,33 @@
+{
+  "name": "call-audit-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Проверка звонков: сверка отчёта операторов с записями разговоров (Next.js)",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 8080 -H 127.0.0.1",
+    "start:lan": "next start -p 8080 -H 0.0.0.0",
+    "audit": "tsx scripts/audit-cli.ts",
+    "compare": "bash scripts/compare.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "yazl": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/yazl": "^3",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}
